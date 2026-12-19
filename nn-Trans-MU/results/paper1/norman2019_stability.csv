@@ -1,0 +1,10 @@
+﻿dataset,model,pair_cos_mean,jacc50_mean
+norman2019,Tied-KKT,0.9996,0.9775
+norman2019,NNDSVD-Ortho,0.9996,0.9775
+norman2019,Ridge-Clip,0.9996,0.9775
+norman2019,Pinv-Clip,0.9996,0.9775
+norman2019,scPNMF,0.9984,0.9484
+norman2019,KKT-MU,0.9986,0.9644
+norman2019,NoKKT-MU,0.9984,0.9759
+norman2019,NN-AE,0.9988,0.9513
+norman2019,NN-AE-Ortho,0.9634,0.853

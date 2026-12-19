@@ -1,0 +1,31 @@
+﻿device,n_cells,model,total_s,cells_per_s,extrapolated
+cpu_1t_csr,50000,"KKT-MU (CSR, k=1)",0.023,2199262.0,False
+cpu_1t_csr,50000,"NoKKT-MU (CSR, k=0)",0.009,5853430.0,False
+cpu_1t_csr,50000,"NNDSVD-Ortho (CSR, t=50)",0.384,130236.0,False
+cpu_1t_csr,50000,sklearn-CD (CSR),0.225,221858.0,False
+gpu_e2e_stream,50000,"KKT-MU (GPU stream, k=1)",0.065,765337.0,False
+gpu_e2e_stream,50000,"NNDSVD-Ortho (GPU stream, t=50)",0.069,726354.0,False
+cpu_1t_csr,100000,"KKT-MU (CSR, k=1)",0.043,2299316.0,False
+cpu_1t_csr,100000,"NoKKT-MU (CSR, k=0)",0.015,6652253.0,False
+cpu_1t_csr,100000,"NNDSVD-Ortho (CSR, t=50)",0.755,132464.0,False
+cpu_1t_csr,100000,sklearn-CD (CSR),0.446,224210.0,False
+gpu_e2e_stream,100000,"KKT-MU (GPU stream, k=1)",0.115,873056.0,False
+gpu_e2e_stream,100000,"NNDSVD-Ortho (GPU stream, t=50)",0.112,893798.0,False
+cpu_1t_csr,250000,"KKT-MU (CSR, k=1)",0.108,2309981.0,False
+cpu_1t_csr,250000,"NoKKT-MU (CSR, k=0)",0.037,6766248.0,False
+cpu_1t_csr,250000,"NNDSVD-Ortho (CSR, t=50)",1.895,131894.0,False
+cpu_1t_csr,250000,sklearn-CD (CSR),1.133,220681.0,True
+gpu_e2e_stream,250000,"KKT-MU (GPU stream, k=1)",0.572,437419.0,False
+gpu_e2e_stream,250000,"NNDSVD-Ortho (GPU stream, t=50)",0.371,674702.0,False
+cpu_1t_csr,500000,"KKT-MU (CSR, k=1)",0.223,2245975.0,False
+cpu_1t_csr,500000,"NoKKT-MU (CSR, k=0)",0.076,6614352.0,False
+cpu_1t_csr,500000,"NNDSVD-Ortho (CSR, t=50)",3.839,130248.0,False
+cpu_1t_csr,500000,sklearn-CD (CSR),2.304,216986.0,True
+gpu_e2e_stream,500000,"KKT-MU (GPU stream, k=1)",0.673,742608.0,False
+gpu_e2e_stream,500000,"NNDSVD-Ortho (GPU stream, t=50)",0.56,892533.0,False
+cpu_1t_csr,1000000,"KKT-MU (CSR, k=1)",0.436,2293751.0,False
+cpu_1t_csr,1000000,"NoKKT-MU (CSR, k=0)",0.151,6608224.0,False
+cpu_1t_csr,1000000,"NNDSVD-Ortho (CSR, t=50)",7.632,131027.0,False
+cpu_1t_csr,1000000,sklearn-CD (CSR),4.62,216455.0,True
+gpu_e2e_stream,1000000,"KKT-MU (GPU stream, k=1)",1.3,769416.0,False
+gpu_e2e_stream,1000000,"NNDSVD-Ortho (GPU stream, t=50)",1.124,889347.0,False

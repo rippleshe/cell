@@ -1,0 +1,33 @@
+﻿device,format,model,repeats,kernel_med_ms,kernel_q25_ms,kernel_q75_ms,kernel_mean_ms
+cpu_1t,dense,KKT-MU (k=1),20,960.886,952.136,976.085,960.606
+cpu_1t,sparse_csr,KKT-MU (k=1),20,20.892,20.525,21.157,20.907
+cpu_1t,dense,NoKKT-MU (k=0),20,477.972,466.4,484.399,477.449
+cpu_1t,sparse_csr,NoKKT-MU (k=0),20,6.937,6.893,7.081,6.982
+cpu_1t,dense,Ridge-Clip,20,697.864,689.051,700.114,694.565
+cpu_1t,sparse_csr,Ridge-Clip,20,7.045,6.95,7.161,7.114
+cpu_1t,dense,scPNMF,20,691.616,684.106,697.471,690.638
+cpu_1t,sparse_csr,scPNMF,20,6.474,6.331,6.604,6.462
+cpu_1t,dense,Tied-KKT (k=1),20,1180.07,1171.426,1188.086,1178.458
+cpu_1t,sparse_csr,Tied-KKT (k=1),20,21.182,20.913,21.462,21.261
+cpu_1t,sparse_csr,Tied-KKT (k=2),20,28.499,28.145,28.927,28.526
+cpu_1t,sparse_csr,Tied-KKT (k=5),20,50.286,49.705,51.31,50.484
+cpu_1t,sparse_csr,Tied-KKT (k=10),20,86.505,85.63,87.512,86.433
+cpu_1t,dense,NNDSVD-Ortho (t=5),20,1214.476,1206.397,1232.172,1215.614
+cpu_1t,dense,NNDSVD-Ortho (t=10),20,1242.806,1233.104,1258.25,1244.207
+cpu_1t,dense,NNDSVD-Ortho (t=25),20,1343.278,1326.892,1354.863,1341.774
+cpu_1t,dense,NNDSVD-Ortho (t=50),10,1529.903,1525.016,1533.0,1523.727
+cpu_1t,sparse_csr,NNDSVD-Ortho (t=50),10,378.328,373.536,381.755,378.362
+cpu_1t,dense,sklearn-CD,3,8379.752,8340.398,8410.831,8374.235
+cpu_1t,sparse_csr,sklearn-CD,5,228.019,226.18,231.279,228.248
+gpu_cuda,dense,KKT-MU (k=1),20,4.965,4.653,5.041,4.904
+gpu_cuda,sparse_csr,KKT-MU (k=1),20,2.138,2.037,2.279,2.17
+gpu_cuda,dense,NoKKT-MU (k=0),20,2.331,2.309,2.589,2.431
+gpu_cuda,sparse_csr,NoKKT-MU (k=0),20,1.003,0.991,1.055,1.037
+gpu_cuda,dense,scPNMF,20,2.369,2.264,2.578,2.411
+gpu_cuda,sparse_csr,scPNMF,20,1.186,1.173,1.234,1.241
+gpu_cuda,dense,Tied-KKT (k=1),20,4.958,4.774,5.023,4.904
+gpu_cuda,sparse_csr,Tied-KKT (k=1),20,2.294,2.269,2.478,2.357
+gpu_cuda,dense,Tied-KKT (k=5),20,5.155,5.009,5.208,5.104
+gpu_cuda,dense,Tied-KKT (k=10),20,5.466,5.329,5.515,5.441
+gpu_cuda,dense,NNDSVD-Ortho (t=50),20,7.616,7.516,7.708,7.648
+gpu_cuda,sparse_csr,NNDSVD-Ortho (t=50),20,5.079,4.98,5.413,5.154

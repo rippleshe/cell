@@ -1,0 +1,11 @@
+﻿dataset,model,pair_cos_mean,jacc50_mean
+baron2016,Tied-KKT,0.9997,0.9838
+baron2016,NNDSVD-Ortho,0.9997,0.9838
+baron2016,Ridge-Clip,0.9997,0.9838
+baron2016,Pinv-Clip,0.9997,0.9838
+baron2016,scPNMF,0.9922,0.8995
+baron2016,sklearn-CD,0.9667,0.8678
+baron2016,KKT-MU,0.9998,0.9879
+baron2016,NoKKT-MU,0.9997,0.9839
+baron2016,NN-AE,0.9921,0.9128
+baron2016,NN-AE-Ortho,0.9994,0.9652

@@ -1,0 +1,12 @@
+# 大型原始与预处理单细胞数据（避免触发 GitHub 100 MB 单文件限制）
+nn-Trans-MU/data/
+
+# 历史归档与废弃探索
+.archive/
+
+# Python 缓存与运行临时文件
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db

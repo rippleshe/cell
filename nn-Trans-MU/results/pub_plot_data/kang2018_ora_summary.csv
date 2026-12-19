@@ -1,0 +1,12 @@
+﻿dataset,model,enriched_programs,total_hits,unique_terms,dup_ratio,go_bp,reactome,hallmark,collectri_tf
+kang2018,MU-NMF,12,383,181,2.12,128,159,58,38
+kang2018,Ortho-NMF,12,382,179,2.13,124,159,62,37
+kang2018,NNDSVD-Ortho,12,232,136,1.71,84,69,52,27
+kang2018,Tied-KKT,12,232,136,1.71,84,69,52,27
+kang2018,scPNMF,11,181,144,1.26,70,68,35,8
+kang2018,sklearn-CD,12,267,146,1.83,95,89,59,24
+kang2018,RandInit-KKT,12,304,170,1.79,122,87,57,38
+kang2018,KKT-MU,12,205,155,1.32,97,62,31,15
+kang2018,NoKKT-MU,12,199,150,1.33,85,64,40,10
+kang2018,KKT-H0,12,203,155,1.31,93,65,30,15
+kang2018,PGD-KKT,12,208,154,1.35,97,65,31,15

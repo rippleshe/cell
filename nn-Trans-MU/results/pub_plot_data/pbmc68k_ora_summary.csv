@@ -1,0 +1,12 @@
+﻿dataset,model,enriched_programs,total_hits,unique_terms,dup_ratio,go_bp,reactome,hallmark,collectri_tf
+pbmc68k,MU-NMF,16,586,178,3.29,153,357,32,44
+pbmc68k,Ortho-NMF,16,538,167,3.22,136,326,35,41
+pbmc68k,NNDSVD-Ortho,16,307,149,2.06,113,100,35,59
+pbmc68k,Tied-KKT,16,307,149,2.06,113,100,35,59
+pbmc68k,scPNMF,13,155,129,1.2,60,56,23,16
+pbmc68k,sklearn-CD,16,460,142,3.24,126,267,32,35
+pbmc68k,RandInit-KKT,16,385,168,2.29,110,202,33,40
+pbmc68k,KKT-MU,16,228,120,1.9,61,87,39,41
+pbmc68k,NoKKT-MU,16,196,122,1.61,43,70,43,40
+pbmc68k,KKT-H0,16,209,113,1.85,51,80,38,40
+pbmc68k,PGD-KKT,15,224,120,1.87,60,94,30,40

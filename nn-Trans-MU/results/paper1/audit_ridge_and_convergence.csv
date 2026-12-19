@@ -1,0 +1,24 @@
+﻿dataset,model,rounds_run,converged,best_lambda,test_mse,train_s,notes
+kang2018,NNDSVD-Ortho (max=500),500,False,,0.363233,8.82,IFN=0.9499 eta2=0.1550 marg=0.1604
+kang2018,NNDSVD-Ortho (max=1500),550,True,,0.363182,8.98,IFN=0.9518 eta2=0.1532 marg=0.1602
+kang2018,Ridge-Clip (<=100),1,True,100.0,0.364374,9.26,IFN=0.9105 eta2=0.1627 marg=0.1483
+kang2018,Ridge-Clip (<=30000),1,True,100.0,0.364374,9.2,IFN=0.9105 eta2=0.1627 marg=0.1483
+hca,NNDSVD-Ortho (max=500),500,False,,0.17802,7.84,
+hca,NNDSVD-Ortho (max=1500),750,True,,0.177903,8.41,
+hca,Ridge-Clip (<=100),1,True,100.0,0.178734,8.2,
+hca,Ridge-Clip (<=30000),1,True,300.0,0.178739,8.21,
+pbmc68k,NNDSVD-Ortho (max=500),500,False,,0.223367,8.75,
+pbmc68k,NNDSVD-Ortho (max=1500),675,True,,0.223235,9.62,
+pbmc68k,Ridge-Clip (<=100),1,True,100.0,0.22395,9.11,
+pbmc68k,Ridge-Clip (<=30000),1,True,100.0,0.22395,9.13,
+baron2016,NNDSVD-Ortho (max=500),500,False,,0.521672,3.33,ARI=0.5556
+baron2016,NNDSVD-Ortho (max=1500),650,True,,0.521162,3.38,ARI=0.5363
+baron2016,Ridge-Clip (<=100),1,True,100.0,0.524555,3.67,ARI=0.5672
+baron2016,Ridge-Clip (<=30000),1,True,1000.0,0.524224,3.68,ARI=0.5474
+kang2018,sklearn-CD (max=1500),229,True,,0.362283,193.21,ref_s42_max1500
+hca,sklearn-CD (max=1500),237,True,,0.178263,188.52,
+pbmc68k,sklearn-CD (max=1500),428,True,,0.222113,290.85,
+baron2016,sklearn-CD (max=1500),504,True,,0.516789,121.99,ARI=0.4910
+nb_scsim_s100,NNDSVD-Ortho (max=500),425,True,,,1.07,
+nb_scsim_s100,Ridge-Clip (<=30000),1,True,300.0,0.837942,1.18,
+nb_scsim_s100,sklearn-CD (max=1500),38,True,,0.837218,1.54,
